@@ -17,4 +17,4 @@ frontend/dist/
 
 # Artefacts IA temporaires (l'artefact ONNX final reste versionné ou géré via Git LFS)
 *.pkl
-EOF
+EOF*.onnx
